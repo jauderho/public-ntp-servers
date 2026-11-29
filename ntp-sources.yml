@@ -1884,7 +1884,7 @@ servers:
   stratum: 1
   location: US
   owner: Daniel Quick
-  notes: Dallas, IPv4 only
+  notes: Dallas, IPv4 and IPv6
   vm: false
 
 - hostname: navobs1.gatech.edu
