@@ -1127,6 +1127,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[ntp.gnpk.zip](https://gnpk.zip/ntp)'
+  AS: AS34872
+  stratum: 2
+  location: Germany
+  owner: Gavin Phratsachack
+  notes: 'Dusseldorf, NTS, IPv4 and IPv6'
+  vm: true
+
 - hostname: stdtime.gov.hk
   AS: AS4780
   stratum: 2
