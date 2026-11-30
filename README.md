@@ -375,6 +375,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp14.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lyon, NTS, IPv4 and IPv6|
 |ntp15.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Valence, NTS, IPv4 and IPv6|
 |ntp16.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, NTS, IPv4 and IPv6|
+|ntp.mediaarchitectu.re|AS197540|2|Germany|simontretter|IPv4 and IPv6|
 |[ntp.gnpk.zip](https://gnpk.zip/ntp)|AS34872|2|Germany|Gavin Phratsachack|Dusseldorf, NTS, IPv4 and IPv6|
 |time.tidepeers.org|AS199524, AS202422|2|Hungary|tidepeers|Budapest, NTS, IPv4 and IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|AS31898|2|Japan|aki|Osaka, IPv4 and IPv6|

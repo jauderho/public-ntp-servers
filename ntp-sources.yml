@@ -1063,6 +1063,14 @@ servers:
   notes: Frankfurt area, NTS, IPv4 and IPv6
   vm: false
 
+- hostname: ntp.mediaarchitectu.re
+  AS: AS197540
+  stratum: 2
+  location: Germany
+  owner: simontretter
+  notes: IPv4 and IPv6
+  vm: true
+
 - hostname: ntps1-0.cs.tu-berlin.de
   AS: AS680
   stratum: 1
