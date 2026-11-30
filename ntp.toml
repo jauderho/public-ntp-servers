@@ -1237,6 +1237,10 @@ address = "ntp.gnpk.zip"
 
 [[source]]
 mode = "server"
+address = "ntp.mediaarchitectu.re"
+
+[[source]]
+mode = "server"
 address = "time.tidepeers.org"
 
 [[source]]

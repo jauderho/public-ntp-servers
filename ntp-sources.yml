@@ -1135,6 +1135,14 @@ servers:
   notes: 'Dusseldorf, NTS, IPv4 and IPv6'
   vm: true
 
+- hostname: ntp.mediaarchitectu.re
+  AS: AS197540
+  stratum: 2
+  location: Germany
+  owner: simontretter
+  notes: IPv4 and IPv6
+  vm: true
+
 - hostname: stdtime.gov.hk
   AS: AS4780
   stratum: 2
