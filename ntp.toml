@@ -1249,6 +1249,10 @@ address = "ntp-jp.aki.sh"
 
 [[source]]
 mode = "server"
+address = "time.corvaglianetworks.com"
+
+[[source]]
+mode = "server"
 address = "any.time.nl"
 
 [[source]]

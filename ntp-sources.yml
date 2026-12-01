@@ -1351,6 +1351,14 @@ servers:
   notes: Part of ntppool.time.nl
   vm: false
 
+- hostname: '[time.corvaglianetworks.com](https://time.corvaglianetworks.com)'
+  AS: AS401144
+  stratum: 2
+  location: Global
+  owner: '[Corvaglia Networks](https://corvaglianetworks.com)'
+  notes: Anycast, IPv4 and IPv6
+  vm: true
+
 - hostname: any.time.nl
   AS: AS210004
   stratum: 2
