@@ -379,6 +379,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp.mediaarchitectu.re|AS197540|2|Germany|simontretter|IPv4 and IPv6|
 |time.tidepeers.org|AS199524, AS202422|2|Hungary|tidepeers|Budapest, NTS, IPv4 and IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|AS31898|2|Japan|aki|Osaka, IPv4 and IPv6|
+|[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|AS401144|2|Global|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 and IPv6|
 |any.time.nl|AS210004|2|Global|[TimeNL](https://time.nl)|Anycast|
 |[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|AS31898|2|Singapore|aki|IPv4 and IPv6|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|AS31898|2|US|aki|Phoenix, IPv4 and IPv6|
