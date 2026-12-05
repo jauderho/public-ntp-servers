@@ -70,7 +70,6 @@ The list is sourced from various public resources and aims to provide configurat
 |time.euro.apple.com|AS714, AS6185|1|Apple NTP|Apple|Europe|
 |time.asia.apple.com|AS714, AS6185|1|Apple NTP|Apple|Asia|
 ||
-|clepsydra.dec.com|Unknown|Unknown|DEC/Compaq/HP|HP||
 |clepsydra.labs.hp.com|AS16509|Unknown|DEC/Compaq/HP|HP||
 |clepsydra.hpl.hp.com|AS16509|Unknown|DEC/Compaq/HP|HP||
 |usno.labs.hp.com|AS16509|Unknown|DEC/Compaq/HP|HP||
@@ -104,23 +103,11 @@ The list is sourced from various public resources and aims to provide configurat
 ||
 |timekeeper.isi.edu|AS2702|1|ISI|Information Sciences Institute||
 ||
-|ntpstm.netbone-digital.com|Unknown|Unknown|NetBone Digital|NetBone Digital||
-||
 |nist1.symmetricom.com|AS3608|1|Microchip|Microchip||
-||
-|ntp.quintex.com|AS62744|Unknown|Quintex|Quintex||
-||
-|ntp1.conectiv.com|AS16069|Unknown|Conectiv|Conectiv||
 ||
 |tock.usshc.com|AS14935|1|USSHC|USSHC||
 ||
-|t2.timegps.net|AS7506|Unknown|timegps.net|timegps.net||
-||
-|gps.layer42.net|AS11491|Unknown|Layer42|Layer42||
-||
-|ntp-ca.stygium.net|AS3978|Unknown|Stygium|Stygium||
-||
-|sesku.planeacion.net|Unknown|Unknown|planeacion.net|planeacion.net||
+|gps.layer42.net|AS11404|Unknown|Layer42|Layer42||
 ||
 |ntp0.nl.uu.net|AS8283|1|KPN|KPN International Carrier||
 |ntp1.nl.uu.net|AS8283|1|KPN|KPN International Carrier||
@@ -129,8 +116,6 @@ The list is sourced from various public resources and aims to provide configurat
 ||
 |ntp-galway.hea.net|AS1213|2|HEAnet|HEAnet|Galway|
 ||
-|ntp1.ona.org|Unknown|Unknown|ona.org|ona.org||
-||
 |ntp.your.org|AS19255|1|your.org|your.org||
 ||
 |ntp.mrow.org|AS19165|1|mrow.org|mrow.org||
@@ -138,8 +123,6 @@ The list is sourced from various public resources and aims to provide configurat
 |ntp.ubuntu.com|AS201815|2|Ubuntu|Canonical|Anycast|
 ||
 |time.xtracloud.net|AS174|4|Qualcomm|Qualcomm||
-||
-|asynchronos.iiss.at|AS8401|Unknown|Austria|ACOnet / University of Vienna||
 ||
 |ntp.i2t.ehu.eus|AS2110|1|Basque Country|University of the Basque Country (EHU)||
 ||
@@ -242,12 +225,10 @@ The list is sourced from various public resources and aims to provide configurat
 |tempus2.gum.gov.pl|AS43900|1|Poland|GUM||
 |ntp.fizyka.umk.pl|AS8805|1|Poland|Nicolaus Copernicus University||
 ||
-|ntp1.usv.ro|AS8713|Unknown|Romania|University Stefan cel Mare Suceava||
-|ntp3.usv.ro|AS8713|Unknown|Romania|University Stefan cel Mare Suceava||
+|ntp1.usv.ro|AS2614|Unknown|Romania|University Stefan cel Mare Suceava||
+|ntp3.usv.ro|AS2614|Unknown|Romania|University Stefan cel Mare Suceava||
 ||
-|ntp.ru|AS8915|Unknown|Russia|Company Delfa Co. Ltd.||
-|ntp.psn.ru|AS41783|Unknown|Russia|ITAEC||
-|ntp.mobatime.ru|Unknown|1|Russia|Mobatime||
+|ntp.ru|AS50245|Unknown|Russia|Company Delfa Co. Ltd.||
 |ntp.ix.ru|AS43832|1|Russia|MSK-IX||
 |ntp.nsu.ru|AS3335|2|Russia|Novosibirsk State University||
 |ntp.rsu.edu.ru|AS47124|1|Russia|Rostov State University||
@@ -255,7 +236,6 @@ The list is sourced from various public resources and aims to provide configurat
 |ntp2.stratum1.ru|AS25515|1|Russia|stratum1.ru||
 |ntp3.stratum1.ru|AS25515|1|Russia|stratum1.ru||
 |ntp4.stratum1.ru|AS25515|1|Russia|stratum1.ru||
-|ntp5.stratum1.ru|Unknown|1|Russia|stratum1.ru||
 |ntp1.stratum2.ru|AS9123, AS25515, AS48347, AS200350|2|Russia|stratum2.ru|Москва|
 |ntp2.stratum2.ru|AS8334, AS12389, AS13238, AS47764|2|Russia|stratum2.ru||
 |ntp3.stratum2.ru|AS8342, AS9123, AS12695, AS12714|2|Russia|stratum2.ru||
@@ -278,7 +258,6 @@ The list is sourced from various public resources and aims to provide configurat
 |tick.espanix.net|AS215424|1|Spain|Espanix||
 |tock.espanix.net|AS215424|1|Spain|Espanix||
 ||
-|timehost.lysator.liu.se|AS1653|Unknown|Sweden|Academic Computer Club Lysator||
 |gbg1.ntp.se|AS57021|1|Sweden|Netnod|Göteborg|
 |gbg2.ntp.se|AS57021|1|Sweden|Netnod|Göteborg|
 |mmo1.ntp.se|AS57021|1|Sweden|Netnod|Malmö|
@@ -307,8 +286,7 @@ The list is sourced from various public resources and aims to provide configurat
 |ntp2.time.in.ua|AS15497|1|Ukraine|time.in.ua||
 |ntp3.time.in.ua|AS15497|2|Ukraine|time.in.ua||
 ||
-|ntp.colby.edu|AS10566|Unknown|US|Colby College||
-|gnomon.cc.columbia.edu|AS117|Unknown|US|Columbia University||
+|gnomon.cc.columbia.edu|AS14|Unknown|US|Columbia University||
 |quicktime.quickok.net|AS63949|1|US|Daniel Quick|Dallas, IPv4 and IPv6|
 |navobs1.gatech.edu|AS2637|1|US|Georgia Institute of Technology||
 |ntp.gsu.edu|AS10631|Unknown|US|Georgia State University||
@@ -340,15 +318,12 @@ The list is sourced from various public resources and aims to provide configurat
 |utcnist2.colorado.edu|AS49, AS104|1|US|NIST|Operated by University of Colorado|
 |utcnist3.colorado.edu|AS49, AS104|1|US|NIST|Operated by University of Colorado|
 |now.okstate.edu|AS111|1|US|Oklahoma State University||
-|otc1.psu.edu|AS38|Unknown|US|Pennsylvania State University||
+|otc1.psu.edu|AS3999|Unknown|US|Pennsylvania State University||
 |ntp1.net.berkeley.edu|AS25|1|US|University of California, Berkeley||
 |ntp2.net.berkeley.edu|AS25|1|US|University of California, Berkeley||
-|tick.ucla.edu|AS52|Unknown|US|University of California, Los Angeles||
-|rackety.udel.edu|AS300|Unknown|US|University of Delaware||
-|mizbeaver.udel.edu|AS300|Unknown|US|University of Delaware||
-|ntp-s1.cise.ufl.edu|AS5730|Unknown|US|University of Florida||
+|rackety.udel.edu|AS2|Unknown|US|University of Delaware||
+|mizbeaver.udel.edu|AS2|Unknown|US|University of Delaware||
 |tick.uh.edu|AS638|2|US|University of Hawaii||
-|level1e.cs.unc.edu|AS2807|Unknown|US|University of North Carolina at Chapel Hill||
 |tick.usno.navy.mil|AS747|1|US|US Navy||
 |tock.usno.navy.mil|AS747|1|US|US Navy||
 |ntp2.usno.navy.mil|AS747|1|US|US Navy||

@@ -145,10 +145,6 @@ address = "time.asia.apple.com"
 # DEC/Compaq/HP
 [[source]]
 mode = "server"
-address = "clepsydra.dec.com"
-
-[[source]]
-mode = "server"
 address = "clepsydra.labs.hp.com"
 
 [[source]]
@@ -258,28 +254,10 @@ mode = "server"
 address = "timekeeper.isi.edu"
 
 
-# NetBone Digital
-[[source]]
-mode = "server"
-address = "ntpstm.netbone-digital.com"
-
-
 # Microchip
 [[source]]
 mode = "server"
 address = "nist1.symmetricom.com"
-
-
-# Quintex
-[[source]]
-mode = "server"
-address = "ntp.quintex.com"
-
-
-# Conectiv
-[[source]]
-mode = "server"
-address = "ntp1.conectiv.com"
 
 
 # USSHC
@@ -288,28 +266,10 @@ mode = "server"
 address = "tock.usshc.com"
 
 
-# timegps.net
-[[source]]
-mode = "server"
-address = "t2.timegps.net"
-
-
 # Layer42
 [[source]]
 mode = "server"
 address = "gps.layer42.net"
-
-
-# Stygium
-[[source]]
-mode = "server"
-address = "ntp-ca.stygium.net"
-
-
-# planeacion.net
-[[source]]
-mode = "server"
-address = "sesku.planeacion.net"
 
 
 # KPN
@@ -334,12 +294,6 @@ mode = "server"
 address = "ntp-galway.hea.net"
 
 
-# ona.org
-[[source]]
-mode = "server"
-address = "ntp1.ona.org"
-
-
 # your.org
 [[source]]
 mode = "server"
@@ -362,12 +316,6 @@ address = "ntp.ubuntu.com"
 [[source]]
 mode = "server"
 address = "time.xtracloud.net"
-
-
-# Austria
-[[source]]
-mode = "server"
-address = "asynchronos.iiss.at"
 
 
 # Basque Country
@@ -751,14 +699,6 @@ address = "ntp.ru"
 
 [[source]]
 mode = "server"
-address = "ntp.psn.ru"
-
-[[source]]
-mode = "server"
-address = "ntp.mobatime.ru"
-
-[[source]]
-mode = "server"
 address = "ntp.ix.ru"
 
 [[source]]
@@ -784,10 +724,6 @@ address = "ntp3.stratum1.ru"
 [[source]]
 mode = "server"
 address = "ntp4.stratum1.ru"
-
-[[source]]
-mode = "server"
-address = "ntp5.stratum1.ru"
 
 [[source]]
 mode = "server"
@@ -873,10 +809,6 @@ address = "tock.espanix.net"
 
 
 # Sweden
-[[source]]
-mode = "server"
-address = "timehost.lysator.liu.se"
-
 [[source]]
 mode = "server"
 address = "gbg1.ntp.se"
@@ -981,10 +913,6 @@ address = "ntp3.time.in.ua"
 
 
 # US
-[[source]]
-mode = "server"
-address = "ntp.colby.edu"
-
 [[source]]
 mode = "server"
 address = "gnomon.cc.columbia.edu"
@@ -1127,10 +1055,6 @@ address = "ntp2.net.berkeley.edu"
 
 [[source]]
 mode = "server"
-address = "tick.ucla.edu"
-
-[[source]]
-mode = "server"
 address = "rackety.udel.edu"
 
 [[source]]
@@ -1139,15 +1063,7 @@ address = "mizbeaver.udel.edu"
 
 [[source]]
 mode = "server"
-address = "ntp-s1.cise.ufl.edu"
-
-[[source]]
-mode = "server"
 address = "tick.uh.edu"
-
-[[source]]
-mode = "server"
-address = "level1e.cs.unc.edu"
 
 [[source]]
 mode = "server"
