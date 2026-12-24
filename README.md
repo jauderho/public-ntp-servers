@@ -271,6 +271,8 @@ The list is sourced from various public resources and aims to provide configurat
 ||
 |[ntp.neel.ch](https://ntp.neel.ch)|AS34569|1|Switzerland|Neel Engineering||
 ||
+|[ntp.alastyr.com](https://ntp.alastyr.com)|AS3188|1|Turkey|[Alastyr](https://www.alastyr.com)|Izmir, GPS/PPS, NTS, IPv4 and IPv6|
+||
 |[eshail.batc.org.uk](https://eshail.batc.org.uk)|AS51048|1|UK|BATC||
 |ntp5.leontp.com|AS61337|1|UK|Leo Bodnar||
 |ntp6.leontp.com|AS61337|1|UK|Leo Bodnar||

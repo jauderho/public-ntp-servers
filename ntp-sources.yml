@@ -1671,6 +1671,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[ntp.alastyr.com](https://ntp.alastyr.com)'
+  AS: AS3188
+  stratum: 1
+  location: Turkey
+  owner: '[Alastyr](https://www.alastyr.com)'
+  notes: Izmir, GPS/PPS, NTS, IPv4 and IPv6
+  vm: false
+
 - hostname: '[eshail.batc.org.uk](https://eshail.batc.org.uk)'
   AS: AS51048
   stratum: 1
