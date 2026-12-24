@@ -856,6 +856,12 @@ mode = "server"
 address = "ntp.neel.ch"
 
 
+# Turkey
+[[source]]
+mode = "server"
+address = "ntp.alastyr.com"
+
+
 # UK
 [[source]]
 mode = "server"
