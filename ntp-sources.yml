@@ -2150,3 +2150,11 @@ servers:
   owner: Wikstrom Telephone Company
   notes: ''
   vm: false
+
+- hostname: '[gingy.pavu.org](https://pavu.org/ntp/)'
+  AS: AS45102
+  stratum: 2
+  location: US
+  owner: '[Pavu Labs](https://pavu.org)'
+  notes: Silicon Valley, NTS, IPv4
+  vm: true
