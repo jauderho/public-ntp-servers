@@ -1157,6 +1157,10 @@ address = "ntp.mediaarchitectu.re"
 
 [[source]]
 mode = "server"
+address = "ntp-hk.bitecart.net"
+
+[[source]]
+mode = "server"
 address = "time.tidepeers.org"
 
 [[source]]
@@ -1186,4 +1190,8 @@ address = "time.globalentry.systems"
 [[source]]
 mode = "server"
 address = "ntp-01.jeffgeerling.com"
+
+[[source]]
+mode = "server"
+address = "ntp-us.bitecart.net"
 
