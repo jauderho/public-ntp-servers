@@ -1093,6 +1093,10 @@ address = "ntp2.wiktel.com"
 # Known VM servers (may be less accurate)
 [[source]]
 mode = "server"
+address = "ntp.gwadar.cn"
+
+[[source]]
+mode = "server"
 address = "ntp1.rdem-systems.com"
 
 [[source]]

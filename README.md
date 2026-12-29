@@ -336,6 +336,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 
 |Hostname|AS|Stratum|Location|Owner|Notes|
 |---|---|:---:|---|---|---|
+|ntp.gwadar.cn|AS37963, AS45102|2|China|[Pavu Labs](https://pavu.org)|Beijing (GeoDNS), NTS, IPv4|
 |ntp1.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, NTS, IPv4 and IPv6|
 |ntp2.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, NTS, IPv4 and IPv6|
 |ntp3.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, NTS, IPv4 and IPv6|
