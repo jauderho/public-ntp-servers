@@ -163,9 +163,9 @@ The list is sourced from various public resources and aims to provide configurat
 |time.ufe.cz|AS25192|1|Czech Republic|UFE CAS||
 ||
 |ntp.viarouge.net|AS207288|2|France|Hubert Viarouge||
-|ntp-0-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|Stratum 1, NTS, IPv4 and IPv6 (IPv4: GNSS; IPv6: GPS and GNSS, see ntp-0-gps-hq and ntp-0-gnss-hq)|
-|ntp-0-gps-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|GPS refclock, NTS, IPv6 only|
-|ntp-0-gnss-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|GNSS (Galileo, GLONASS) refclock, NTS, IPv6 only|
+|ntp-0-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|Stratum 1, IPv4 & IPv6|
+|ntp-0-gps-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|GPS refclock, IPv6|
+|ntp-0-gnss-hq.rdem-systems.com|AS12322|1|France|[RDEM Systems](https://www.rdem-systems.com)|GNSS refclock, IPv6|
 ||
 |ntp.dianacht.de|AS24940|2|Germany|dianacht.de||
 |time.fu-berlin.de|AS680|1|Germany|Freie Universitaet Berlin||
@@ -175,8 +175,8 @@ The list is sourced from various public resources and aims to provide configurat
 |ntp3.hetzner.de|AS24940|2|Germany|Hetzner Online||
 |ptbtime1.ptb.de|AS1896|1|Germany|PTB||
 |ptbtime2.ptb.de|AS1896|1|Germany|PTB||
-|ntp7.rdem-systems.com|AS16276|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, NTS, IPv4 and IPv6|
-|ntp13.rdem-systems.com|AS16276|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, NTS, IPv4 and IPv6|
+|ntp7.rdem-systems.com|AS16276|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 & IPv6|
+|ntp13.rdem-systems.com|AS16276|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 & IPv6|
 |ntps1-0.cs.tu-berlin.de|AS680|1|Germany|Technische Universitaet Berlin||
 |ntps1-1.cs.tu-berlin.de|AS680|1|Germany|Technische Universitaet Berlin||
 |ntps1-0.uni-erlangen.de|AS680|1|Germany|University of Erlangen-Nuremberg||
@@ -271,6 +271,8 @@ The list is sourced from various public resources and aims to provide configurat
 ||
 |[ntp.neel.ch](https://ntp.neel.ch)|AS34569|1|Switzerland|Neel Engineering||
 ||
+|[ntp.alastyr.com](https://ntp.alastyr.com)|AS3188|1|Turkey|[Alastyr](https://www.alastyr.com)|Izmir, GPS/PPS, IPv4 & IPv6|
+||
 |[eshail.batc.org.uk](https://eshail.batc.org.uk)|AS51048|1|UK|BATC||
 |ntp5.leontp.com|AS61337|1|UK|Leo Bodnar||
 |ntp6.leontp.com|AS61337|1|UK|Leo Bodnar||
@@ -287,7 +289,7 @@ The list is sourced from various public resources and aims to provide configurat
 |ntp3.time.in.ua|AS15497|2|Ukraine|time.in.ua||
 ||
 |gnomon.cc.columbia.edu|AS14|Unknown|US|Columbia University||
-|quicktime.quickok.net|AS63949|1|US|Daniel Quick|Dallas, IPv4 and IPv6|
+|quicktime.quickok.net|AS63949|1|US|Daniel Quick|Dallas, IPv4 & IPv6|
 |navobs1.gatech.edu|AS2637|1|US|Georgia Institute of Technology||
 |ntp.gsu.edu|AS10631|Unknown|US|Georgia State University||
 |time-gps.globalentry.systems|AS394195|2|US|Global Entry Systems|Colorado. GPS/PPS stratum 1 upstream|
@@ -336,31 +338,31 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 
 |Hostname|AS|Stratum|Location|Owner|Notes|
 |---|---|:---:|---|---|---|
-|ntp1.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, NTS, IPv4 and IPv6|
-|ntp2.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, NTS, IPv4 and IPv6|
-|ntp3.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, NTS, IPv4 and IPv6|
-|ntp4.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, NTS, IPv4 and IPv6|
-|ntp5.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, NTS, IPv4 and IPv6|
-|ntp6.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, NTS, IPv4 and IPv6|
-|ntp8.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, NTS, IPv4 and IPv6|
-|ntp9.rdem-systems.com|AS1299|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, NTS, IPv4 and IPv6|
-|ntp10.rdem-systems.com|AS29075|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, NTS, IPv4 and IPv6|
-|ntp11.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|TH2 Paris, NTS, IPv4 and IPv6|
-|ntp12.rdem-systems.com|AS51167|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lauterbourg, NTS, IPv4 and IPv6|
-|ntp14.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lyon, NTS, IPv4 and IPv6|
-|ntp15.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Valence, NTS, IPv4 and IPv6|
-|ntp16.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, NTS, IPv4 and IPv6|
-|[ntp.gnpk.zip](https://gnpk.zip/ntp)|AS34872|2|Germany|Gavin Phratsachack|Dusseldorf, NTS, IPv4 and IPv6|
-|ntp.mediaarchitectu.re|AS197540|2|Germany|simontretter|IPv4 and IPv6|
-|time.tidepeers.org|AS199524, AS202422|2|Hungary|tidepeers|Budapest, NTS, IPv4 and IPv6|
-|[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|AS31898|2|Japan|aki|Osaka, IPv4 and IPv6|
-|[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|AS401144|2|Global|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 and IPv6|
+|ntp1.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|ntp2.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|ntp3.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp4.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp5.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp6.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp8.rdem-systems.com|AS206014|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp9.rdem-systems.com|AS1299|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|ntp10.rdem-systems.com|AS29075|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp11.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|TH2 Paris, IPv4 & IPv6|
+|ntp12.rdem-systems.com|AS51167|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lauterbourg, IPv4 & IPv6|
+|ntp14.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lyon, IPv4 & IPv6|
+|ntp15.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Valence, IPv4 & IPv6|
+|ntp16.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, IPv4 & IPv6|
+|[ntp.gnpk.zip](https://gnpk.zip/ntp)|AS34872|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
+|ntp.mediaarchitectu.re|AS197540|2|Germany|simontretter|IPv4 & IPv6|
+|time.tidepeers.org|AS199524, AS202422|2|Hungary|tidepeers|Budapest, IPv4 & IPv6|
+|[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|AS31898|2|Japan|aki|Osaka, IPv4 & IPv6|
+|[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|AS401144|2|Global|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 & IPv6|
 |any.time.nl|AS210004|2|Global|[TimeNL](https://time.nl)|Anycast|
-|[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|AS31898|2|Singapore|aki|IPv4 and IPv6|
-|[ntp-us.aki.sh](https://ntp-us.aki.sh)|AS31898|2|US|aki|Phoenix, IPv4 and IPv6|
+|[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|AS31898|2|Singapore|aki|IPv4 & IPv6|
+|[ntp-us.aki.sh](https://ntp-us.aki.sh)|AS31898|2|US|aki|Phoenix, IPv4 & IPv6|
 |time.globalentry.systems|AS31898|2|US|Global Entry Systems|Chicago. Fixed NIST/USNO/PTB/Cloudflare NTS ensemble|
-|[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|AS40021|2|US|Jeff Geerling|St. Louis, IPv4 only|
-|[gingy.pavu.org](https://pavu.org/ntp/)|AS45102|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, NTS, IPv4|
+|[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|AS40021|2|US|Jeff Geerling|St. Louis, IPv4|
+|[gingy.pavu.org](https://pavu.org/ntp/)|AS45102|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
 
 ## Star History
 <a href="https://star-history.com/#jauderho/public-ntp-servers&Timeline">
