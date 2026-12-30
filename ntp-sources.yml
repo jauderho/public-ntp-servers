@@ -1079,6 +1079,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
+  AS: AS207847
+  stratum: 3
+  location: Hong Kong
+  owner: SheepLab
+  notes: IPv4 & IPv6
+  vm: true
+
 - hostname: ntp.atomki.mta.hu
   AS: AS197038
   stratum: 2
@@ -2078,6 +2086,14 @@ servers:
   owner: Pennsylvania State University
   notes: ''
   vm: false
+
+- hostname: '[ntp-us.bitecart.net](https://sheeplab.bitecart.net)'
+  AS: AS394727
+  stratum: 2
+  location: US
+  owner: SheepLab
+  notes: Dallas, IPv4 & IPv6
+  vm: true
 
 - hostname: ntp1.net.berkeley.edu
   AS: AS25

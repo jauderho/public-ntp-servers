@@ -354,6 +354,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp16.rdem-systems.com|AS199275|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, IPv4 & IPv6|
 |[ntp.gnpk.zip](https://gnpk.zip/ntp)|AS34872|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
 |ntp.mediaarchitectu.re|AS197540|2|Germany|simontretter|IPv4 & IPv6|
+|[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)|AS207847|3|Hong Kong|SheepLab|IPv4 & IPv6|
 |time.tidepeers.org|AS199524, AS202422|2|Hungary|tidepeers|Budapest, IPv4 & IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|AS31898|2|Japan|aki|Osaka, IPv4 & IPv6|
 |[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|AS401144|2|Global|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 & IPv6|
@@ -363,6 +364,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |time.globalentry.systems|AS31898|2|US|Global Entry Systems|Chicago. Fixed NIST/USNO/PTB/Cloudflare NTS ensemble|
 |[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|AS40021|2|US|Jeff Geerling|St. Louis, IPv4|
 |[gingy.pavu.org](https://pavu.org/ntp/)|AS45102|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
+|[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|AS394727|2|US|SheepLab|Dallas, IPv4 & IPv6|
 
 ## Star History
 <a href="https://star-history.com/#jauderho/public-ntp-servers&Timeline">
