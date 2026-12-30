@@ -362,6 +362,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|AS31898|2|US|aki|Phoenix, IPv4 & IPv6|
 |time.globalentry.systems|AS31898|2|US|Global Entry Systems|Chicago. Fixed NIST/USNO/PTB/Cloudflare NTS ensemble|
 |[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|AS40021|2|US|Jeff Geerling|St. Louis, IPv4|
+|[gingy.pavu.org](https://pavu.org/ntp/)|AS45102|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
 
 ## Star History
 <a href="https://star-history.com/#jauderho/public-ntp-servers&Timeline">

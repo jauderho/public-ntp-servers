@@ -1193,3 +1193,7 @@ address = "time.globalentry.systems"
 mode = "server"
 address = "ntp-01.jeffgeerling.com"
 
+[[source]]
+mode = "server"
+address = "gingy.pavu.org"
+
