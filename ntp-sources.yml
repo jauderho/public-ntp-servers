@@ -780,7 +780,7 @@ servers:
   stratum: 1
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: 'Stratum 1, NTS, IPv4 and IPv6 (IPv4: GNSS; IPv6: GPS and GNSS, see ntp-0-gps-hq and ntp-0-gnss-hq)'
+  notes: Stratum 1, IPv4 & IPv6
   vm: false
 
 - hostname: ntp-0-gps-hq.rdem-systems.com
@@ -788,7 +788,7 @@ servers:
   stratum: 1
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: GPS refclock, NTS, IPv6 only
+  notes: GPS refclock, IPv6
   vm: false
 
 - hostname: ntp-0-gnss-hq.rdem-systems.com
@@ -796,7 +796,7 @@ servers:
   stratum: 1
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: GNSS (Galileo, GLONASS) refclock, NTS, IPv6 only
+  notes: GNSS refclock, IPv6
   vm: false
 
 - hostname: ntp1.rdem-systems.com
@@ -804,7 +804,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA4, NTS, IPv4 and IPv6
+  notes: Equinix PA4, IPv4 & IPv6
   vm: true
 
 - hostname: ntp2.rdem-systems.com
@@ -812,7 +812,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA4, NTS, IPv4 and IPv6
+  notes: Equinix PA4, IPv4 & IPv6
   vm: true
 
 - hostname: ntp3.rdem-systems.com
@@ -820,7 +820,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA3, NTS, IPv4 and IPv6
+  notes: Equinix PA3, IPv4 & IPv6
   vm: true
 
 - hostname: ntp4.rdem-systems.com
@@ -828,7 +828,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA3, NTS, IPv4 and IPv6
+  notes: Equinix PA3, IPv4 & IPv6
   vm: true
 
 - hostname: ntp5.rdem-systems.com
@@ -836,7 +836,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA5, NTS, IPv4 and IPv6
+  notes: Equinix PA5, IPv4 & IPv6
   vm: true
 
 - hostname: ntp6.rdem-systems.com
@@ -844,7 +844,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA5, NTS, IPv4 and IPv6
+  notes: Equinix PA5, IPv4 & IPv6
   vm: true
 
 - hostname: ntp8.rdem-systems.com
@@ -852,7 +852,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA5, NTS, IPv4 and IPv6
+  notes: Equinix PA5, IPv4 & IPv6
   vm: true
 
 - hostname: ntp9.rdem-systems.com
@@ -860,7 +860,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA4, NTS, IPv4 and IPv6
+  notes: Equinix PA4, IPv4 & IPv6
   vm: true
 
 - hostname: ntp10.rdem-systems.com
@@ -868,7 +868,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Equinix PA3, NTS, IPv4 and IPv6
+  notes: Equinix PA3, IPv4 & IPv6
   vm: true
 
 - hostname: ntp11.rdem-systems.com
@@ -876,7 +876,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: TH2 Paris, NTS, IPv4 and IPv6
+  notes: TH2 Paris, IPv4 & IPv6
   vm: true
 
 - hostname: ntp12.rdem-systems.com
@@ -884,7 +884,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Lauterbourg, NTS, IPv4 and IPv6
+  notes: Lauterbourg, IPv4 & IPv6
   vm: true
 
 - hostname: ntp14.rdem-systems.com
@@ -892,7 +892,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Lyon, NTS, IPv4 and IPv6
+  notes: Lyon, IPv4 & IPv6
   vm: true
 
 - hostname: ntp15.rdem-systems.com
@@ -900,7 +900,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Valence, NTS, IPv4 and IPv6
+  notes: Valence, IPv4 & IPv6
   vm: true
 
 - hostname: ntp16.rdem-systems.com
@@ -908,7 +908,7 @@ servers:
   stratum: 2
   location: France
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Paris, NTS, IPv4 and IPv6
+  notes: Paris, IPv4 & IPv6
   vm: true
 
 - hostname: ntp.dianacht.de
@@ -940,7 +940,7 @@ servers:
   stratum: 2
   location: Germany
   owner: Gavin Phratsachack
-  notes: 'Dusseldorf, NTS, IPv4 and IPv6'
+  notes: Dusseldorf, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.hetzner.de
@@ -988,7 +988,7 @@ servers:
   stratum: 2
   location: Germany
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Frankfurt area, NTS, IPv4 and IPv6
+  notes: Frankfurt area, IPv4 & IPv6
   vm: false
 
 - hostname: ntp13.rdem-systems.com
@@ -996,7 +996,7 @@ servers:
   stratum: 2
   location: Germany
   owner: '[RDEM Systems](https://www.rdem-systems.com)'
-  notes: Frankfurt area, NTS, IPv4 and IPv6
+  notes: Frankfurt area, IPv4 & IPv6
   vm: false
 
 - hostname: ntp.mediaarchitectu.re
@@ -1004,7 +1004,7 @@ servers:
   stratum: 2
   location: Germany
   owner: simontretter
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: true
 
 - hostname: ntps1-0.cs.tu-berlin.de
@@ -1081,10 +1081,10 @@ servers:
 
 - hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
   AS: AS207847
-  stratum: 2
+  stratum: 3
   location: Hong Kong
   owner: SheepLab
-  notes: NTS, IPv4 and IPv6, non-leap-smeared
+  notes: IPv4 & IPv6
   vm: true
 
 - hostname: ntp.atomki.mta.hu
@@ -1100,7 +1100,7 @@ servers:
   stratum: 2
   location: Hungary
   owner: tidepeers
-  notes: Budapest, NTS, IPv4 and IPv6
+  notes: Budapest, IPv4 & IPv6
   vm: true
 
 - hostname: time.nplindia.org
@@ -1188,7 +1188,7 @@ servers:
   stratum: 2
   location: Japan
   owner: aki
-  notes: Osaka, IPv4 and IPv6
+  notes: Osaka, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.jst.mfeed.ad.jp
@@ -1292,7 +1292,7 @@ servers:
   stratum: 2
   location: Global
   owner: '[Corvaglia Networks](https://corvaglianetworks.com)'
-  notes: Anycast, IPv4 and IPv6
+  notes: Anycast, IPv4 & IPv6
   vm: true
 
 - hostname: any.time.nl
@@ -1556,7 +1556,7 @@ servers:
   stratum: 2
   location: Singapore
   owner: aki
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: true
 
 - hostname: hora.roa.es
@@ -1679,6 +1679,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[ntp.alastyr.com](https://ntp.alastyr.com)'
+  AS: AS3188
+  stratum: 1
+  location: Turkey
+  owner: '[Alastyr](https://www.alastyr.com)'
+  notes: Izmir, GPS/PPS, IPv4 & IPv6
+  vm: false
+
 - hostname: '[eshail.batc.org.uk](https://eshail.batc.org.uk)'
   AS: AS51048
   stratum: 1
@@ -1788,7 +1796,7 @@ servers:
   stratum: 2
   location: US
   owner: aki
-  notes: Phoenix, IPv4 and IPv6
+  notes: Phoenix, IPv4 & IPv6
   vm: true
 
 - hostname: gnomon.cc.columbia.edu
@@ -1804,7 +1812,7 @@ servers:
   stratum: 1
   location: US
   owner: Daniel Quick
-  notes: Dallas, IPv4 and IPv6
+  notes: Dallas, IPv4 & IPv6
   vm: false
 
 - hostname: navobs1.gatech.edu
@@ -1868,7 +1876,7 @@ servers:
   stratum: 2
   location: US
   owner: Jeff Geerling
-  notes: St. Louis, IPv4 only
+  notes: St. Louis, IPv4
   vm: true
 
 - hostname: bonehed.lcs.mit.edu
@@ -2063,6 +2071,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[gingy.pavu.org](https://pavu.org/ntp/)'
+  AS: AS45102
+  stratum: 2
+  location: US
+  owner: '[Pavu Labs](https://pavu.org)'
+  notes: Silicon Valley, IPv4
+  vm: true
+
 - hostname: otc1.psu.edu
   AS: AS3999
   stratum: Unknown
@@ -2076,7 +2092,7 @@ servers:
   stratum: 2
   location: US
   owner: SheepLab
-  notes: Dallas, TX, NTS, IPv4 and IPv6, non-leap-smeared
+  notes: Dallas, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.net.berkeley.edu

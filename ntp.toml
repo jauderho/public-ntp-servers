@@ -856,6 +856,12 @@ mode = "server"
 address = "ntp.neel.ch"
 
 
+# Turkey
+[[source]]
+mode = "server"
+address = "ntp.alastyr.com"
+
+
 # UK
 [[source]]
 mode = "server"
@@ -1190,6 +1196,10 @@ address = "time.globalentry.systems"
 [[source]]
 mode = "server"
 address = "ntp-01.jeffgeerling.com"
+
+[[source]]
+mode = "server"
+address = "gingy.pavu.org"
 
 [[source]]
 mode = "server"
